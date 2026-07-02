@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<RevitAddIns>
+
+	<AddIn Type="Application">
+
+		<Assembly>AddinTemplate2026.dll</Assembly>
+
+		<AddInId></AddInId>
+
+		<FullClassName>AddinTemplate2026.AddinTemplate2026</FullClassName>
+
+		<Name>AddinTemplate2026</Name>
+
+		<VendorId></VendorId>
+
+		<VendorDescription></VendorDescription>
+
+	</AddIn>
+
+</RevitAddIns>
+
